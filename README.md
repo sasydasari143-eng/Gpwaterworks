@@ -1,16 +1,16 @@
-# GP Water Works · v0.2
+# GP Water Works · v0.3
 
 ![నీటి సరఫరా పనుల డ్యాష్‌బోర్డ్ నమూనా](design.jpg)
 
-v0.2 • బిల్డ్ 3 — పైన ఉన్నది డిజైన్ నమూనా. మీ ప్రోటోటైప్‌లోని బ్యానర్, మోటార్, లీకేజీ, పైప్ లైన్ చిత్రాలు వాడాం. సెట్టింగ్స్‌లో శంకరంపేట (A), మండలం, మెదక్ జిల్లా వివరాలను మీ ప్రాంతానికి మార్చుకోండి. పని కార్డును నొక్కి ఫొటో, స్థానం నమోదు చేయండి. సింక్ కోసం రెండు ఫోన్లలో ఒకే ప్రైవేట్ షేర్డ్ ఫోల్డర్ ఎంచుకొని “సింక్ చేయండి” నొక్కాలి. Android ఫోల్డర్ ఎంపికకు మద్దతిచ్చే క్లౌడ్ సేవ అవసరం. ఫోల్డర్‌లోని పనులు, నివేదికలు సభ్యులందరికీ కనిపిస్తాయి. ఫొటోలు, GPS ఫోన్‌లోనే ఉంటాయి. పరికరంపై పరీక్ష ఇంకా జరగలేదు.
+v0.3 • బిల్డ్ 4 — హోమ్, పనుల జాబితా, పని నమోదు, నివేదికలు, సింక్, సెట్టింగ్స్ వేర్వేరు తెరల్లో ఉన్నాయి. ఈ విడుదలలో క్లౌడ్ సేవ ఇంకా ప్రారంభించలేదు. ఆఫ్‌లైన్ పనులు వాడుకోవచ్చు. Firebase ప్రాజెక్ట్, Firestore, Google Drive సేవ ఏర్పాటు చేసిన తర్వాతే ఆటో సింక్ పనిచేస్తుంది. Google Drive ఖాతాను మేనేజర్ మాత్రమే అనుసంధానించాలి. తదుపరి అప్‌డేట్ కోసం సెట్టింగ్స్‌లో తనిఖీ చేయండి. డౌన్‌లోడ్, సంతకం తనిఖీ తర్వాత Android అనుమతి ఇవ్వాలి. పైన ఉన్నది డిజైన్ నమూనా. మొబైల్‌లో పరీక్ష ఇంకా జరగలేదు.
 
 ## యాప్ ఐకాన్లు • Manager M1 / Worker W3
 
 <p><img width="42%" alt="నిర్వాహకుడి యాప్" src="Manager-icon.png"> <img width="42%" alt="సిబ్బంది యాప్" src="Worker-icon.png"></p>
 
-*వెర్షన్ 0.2 ఐకాన్లు*
+*వెర్షన్ 0.3 ఐకాన్లు*
 
-[వెబ్‌సైట్](https://sasydasari143-eng.github.io/Gpwaterworks/) · [Manager APK](https://github.com/sasydasari143-eng/Gpwaterworks/releases/download/v0.2/GPWaterWorks-Manager.apk) · [Worker APK](https://github.com/sasydasari143-eng/Gpwaterworks/releases/download/v0.2/GPWaterWorks-Worker.apk)
+[వెబ్‌సైట్](https://sasydasari143-eng.github.io/Gpwaterworks/) · [Manager APK](https://github.com/sasydasari143-eng/Gpwaterworks/releases/download/v0.3/GPWaterWorks-Manager.apk) · [Worker APK](https://github.com/sasydasari143-eng/Gpwaterworks/releases/download/v0.3/GPWaterWorks-Worker.apk)
 
 ## గ్రామ పంచాయతీ నీటి సరఫరా పనులు
 
@@ -30,13 +30,16 @@ Manager యాప్‌లో “కొత్త పని నమోదు” �
 
 ## డేటా ఎక్కడ ఉంటుంది?
 
-పనులు ముందుగా ఫోన్‌లో భద్రపడతాయి. ఇంటర్నెట్ లేకున్నా పనులు నమోదు చేయవచ్చు. రెండు ఫోన్ల మధ్య వివరాలు స్వయంగా మారవు. సందేశాలను మార్చకుండా నమ్మకమైన వ్యక్తులతో మాత్రమే పంచుకోండి. యాప్ తొలగిస్తే అందులోని వివరాలు పోతాయి.
+పనులు ముందుగా ఫోన్‌లో భద్రపడతాయి. ఇంటర్నెట్ లేకున్నా పనులు నమోదు చేయవచ్చు. క్లౌడ్ సెటప్ చేసేవరకు రెండు ఫోన్ల మధ్య వివరాలు స్వయంగా మారవు. సందేశాలను మార్చకుండా నమ్మకమైన వ్యక్తులతో మాత్రమే పంచుకోండి. యాప్ తొలగిస్తే అందులోని వివరాలు పోతాయి.
 
 ## ఇన్‌స్టాలేషన్, నవీకరణలు
 
 Android 8.0 లేదా ఆపై వెర్షన్ ఉన్న ఫోన్‌లో మీ పాత్రకు సరిపోయే APK డౌన్‌లోడ్ చేసి ఇన్‌స్టాల్ చేయండి. ఇంటర్నెట్ ఉంటే యాప్ తెరిచినప్పుడు GitHubలో కొత్త వెర్షన్ కోసం తనిఖీ చేస్తుంది. కొత్త వెర్షన్ అందుబాటులో ఉంటే డౌన్‌లోడ్ చేసి ఇన్‌స్టాల్ చేయడానికి మీ అనుమతి అవసరం.
 
-[Manager సోర్స్ కోడ్](https://github.com/sasydasari143-eng/Gpwaterworks/releases/download/v0.2/GPWaterWorks-Manager-source.zip) · [Worker సోర్స్ కోడ్](https://github.com/sasydasari143-eng/Gpwaterworks/releases/download/v0.2/GPWaterWorks-Worker-source.zip)
+[Manager సోర్స్ కోడ్](https://github.com/sasydasari143-eng/Gpwaterworks/releases/download/v0.3/GPWaterWorks-Manager-source.zip) · [Worker సోర్స్ కోడ్](https://github.com/sasydasari143-eng/Gpwaterworks/releases/download/v0.3/GPWaterWorks-Worker-source.zip)
 
 
+
+
+[క్లౌడ్ కోడ్, ఏర్పాటు సూచనలు](https://github.com/sasydasari143-eng/Gpwaterworks/releases/download/v0.3/GPWaterWorks-Cloud-source.zip)
 
