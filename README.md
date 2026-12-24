@@ -1,5 +1,11 @@
 # GP Water Works · v0.1
 
+![నీటి సరఫరా పనుల డ్యాష్‌బోర్డ్ నమూనా](design.jpg)
+
+ఇది ప్రతిపాదిత డిజైన్. చిత్రంలోని ఫొటో అప్‌లోడ్, GPS లొకేషన్, క్లౌడ్ సింక్ సదుపాయాలు v0.1లో లేవు. ప్రస్తుత యాప్‌లలో పని వివరాలను సందేశాల ద్వారా పంచుకోవచ్చు.
+
+## ప్రస్తుత యాప్‌ల నమూనాలు
+
 <p><img width="42%" alt="నిర్వాహకుడి యాప్" src="manager.png"> <img width="42%" alt="సిబ్బంది యాప్" src="worker.png"></p>
 
 *యాప్‌ల నమూనా చిత్రాలు • ఉదాహరణకు చూపిన పనులు*
@@ -31,3 +37,4 @@ Manager యాప్‌లో “పని అప్పగించండి” 
 Android 8.0 లేదా ఆపై వెర్షన్ ఉన్న ఫోన్‌లో మీ పాత్రకు సరిపోయే APK డౌన్‌లోడ్ చేసి ఇన్‌స్టాల్ చేయండి. ఇంటర్నెట్ ఉంటే యాప్ తెరిచినప్పుడు GitHubలో కొత్త వెర్షన్ కోసం తనిఖీ చేస్తుంది. కొత్త వెర్షన్ అందుబాటులో ఉంటే డౌన్‌లోడ్ చేసి ఇన్‌స్టాల్ చేయడానికి మీ అనుమతి అవసరం.
 
 [Manager సోర్స్ కోడ్](https://github.com/sasydasari143-eng/Gpwaterworks/releases/download/v0.1/GPWaterWorks-Manager-source.zip) · [Worker సోర్స్ కోడ్](https://github.com/sasydasari143-eng/Gpwaterworks/releases/download/v0.1/GPWaterWorks-Worker-source.zip)
+
